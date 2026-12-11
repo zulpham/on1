@@ -1,0 +1,34 @@
+{
+  "orders_by_customer": [
+    {
+      "Plan": {
+        "Node Type": "Index Scan",
+        "Total Cost": 10.1,
+        "Plan Rows": 10,
+        "Relation Name": "orders",
+        "Index Name": "orders_customer_idx",
+        "Index Cond": "(customer_id = 42)",
+        "Actual Total Time": 0.15,
+        "Shared Hit Blocks": 5,
+        "Shared Read Blocks": 0
+      },
+      "Planning Time": 0.1
+    }
+  ],
+  "recent_orders": [
+    {
+      "Plan": {
+        "Node Type": "Index Scan",
+        "Total Cost": 11.0,
+        "Plan Rows": 10,
+        "Relation Name": "orders",
+        "Index Name": "orders_customer_idx",
+        "Index Cond": "(customer_id = 42)",
+        "Actual Total Time": 0.28,
+        "Shared Hit Blocks": 9,
+        "Shared Read Blocks": 0
+      },
+      "Planning Time": 0.1
+    }
+  ]
+}
